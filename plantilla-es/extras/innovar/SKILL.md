@@ -18,7 +18,7 @@ Varios investigadores (subagentes en paralelo) buscan en la web cómo rubros aje
 
 ## Cuándo usarla y cuándo no
 
-- **Sí:** un problema real con ESTRUCTURA (un proceso, incentivos, cómo se mueve la plata o la gente) donde lo normal del rubro no alcanza o se busca un ángulo nuevo. Ej.: "los alumnos compran el curso y no lo terminan", "el cliente nos llama solo para el lanzamiento y después desaparece".
+- **Sí:** un problema real con ESTRUCTURA (un proceso, incentivos, cómo se mueve la plata o la gente) donde lo normal del rubro no alcanza o se busca un ángulo nuevo. Ej.: "los clientes compran una vez y no vuelven", "el cliente nos llama solo para una cosa puntual y después desaparece".
 - **No:** para armar una idea desde cero (charla normal); para atacar algo ya armado (`/roast`); para decisiones de gusto o nombres (no hay mecanismo que trasladar); para preguntas de datos (`/investigar`).
 
 ## El proceso
@@ -27,8 +27,8 @@ Varios investigadores (subagentes en paralelo) buscan en la web cómo rubros aje
 
 > El cruce es tan bueno como la abstracción. Si mandás el problema crudo salen analogías de superficie ("hotelería → programa de puntos"). Y si no la escribís, cada investigador abstrae a su manera con el MISMO cerebro, y se parecen todos.
 
-1. **Llevá el problema a su forma estructural.** No "cómo consigo más alumnos" sino "cómo convertís compradores de una sola vez en recurrentes cuando el producto se consume una sola vez". Una o dos frases, sin el rubro adentro. Si ayuda, leé el archivo del proyecto o área que corresponde (según el mapa), el cliente (`empresa/clientes/<cliente>.md`) o el proyecto (`proyectos/<nombre>.md`).
-2. **Anotá cómo lo resuelve hoy el rubro** (lanzamientos digitales, infoproductos): por lo que cuenta el usuario o con 1 búsqueda rápida. Es la línea de base para después decir "esto ya se usa acá". Si la línea de base sola ya resuelve el problema y el usuario no la está haciendo, decilo en el punto de control: capaz acá no hay que innovar.
+1. **Llevá el problema a su forma estructural.** No "cómo consigo más clientes" sino "cómo convertís compradores de una sola vez en recurrentes cuando el producto se consume una sola vez". Una o dos frases, sin el rubro adentro. Si ayuda, leé el archivo del proyecto o área que corresponde (según el mapa), el cliente (`empresa/clientes/<cliente>.md`) o el proyecto (`proyectos/<nombre>.md`).
+2. **Anotá cómo lo resuelve hoy su rubro** (el de su negocio): por lo que cuenta el usuario o con 1 búsqueda rápida. Es la línea de base para después decir "esto ya se usa acá". Si la línea de base sola ya resuelve el problema y el usuario no la está haciendo, decilo en el punto de control: capaz acá no hay que innovar.
 3. **Elegí 5 rubros a partir de la abstracción** ("¿qué otros rubros tienen esta misma estructura?"): 2 cercanos, 2 a media distancia, 1 lejano (la distancia media suele dar lo mejor; el lejano es la apuesta). Solo rubros con información pública que se pueda buscar.
 4. **PUNTO DE CONTROL — mostrale al usuario y esperá su OK:** la abstracción, la línea de base y los 5 rubros. Puede vetar, cambiar o sumar. 30 segundos acá salvan toda la corrida.
 

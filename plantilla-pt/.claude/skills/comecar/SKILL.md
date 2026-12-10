@@ -37,8 +37,8 @@ A vida dele, não só o cargo: o que faz, a que se dedica (pode ter mais de um n
 O que ele gostaria que o AIOS soubesse sempre, sem precisar repetir: dados da empresa e dos clientes, decisões e por que as tomou, processos ("como fazemos X"), preços e números, contatos, ideias, reuniões, documentos, aprendizados, o jeito dele de escrever. Pergunte do que ele se esquece, o que sempre perguntam para ele e o que ele procura com frequência. **Tudo o que ele quiser entra**: não corte "para começar".
 
 ### 4. De onde chega a informação, e como se conecta
-Para cada fonte (e-mail, agenda, WhatsApp, ClickUp, Drive, planilhas, Hotmart, ActiveCampaign, Discord, gravações de reuniões, banco, a que for): o que tem ali, quanto ele usa e se gostaria que o Claude lesse, escrevesse ou as duas coisas. E **explique em uma linha como seria conectada**:
-- **Conector do claude.ai** (o mais simples: é ativado em claude.ai → Configurações → Conectores e aparece sozinho aqui). Hoje existem, por exemplo, Gmail, Google Calendar, Google Drive e ClickUp. Veja com `/mcp` quais ele já tem.
+Para cada fonte (e-mail, agenda, WhatsApp, Instagram, Drive, planilhas, o sistema de vendas ou reservas, ClickUp, gravações de reuniões, banco, a que for): o que tem ali, quanto usa e se gostaria que o Claude lesse, escrevesse ou as duas coisas. E **explique em uma linha como seria conectada**:
+- **Conector do claude.ai** (o mais simples: é ativado em claude.ai → Configurações → Conectores e aparece sozinho aqui). Hoje existem, por exemplo, Gmail, Google Calendar, Google Drive e ClickUp. Veja com `/mcp` quais já tem.
 - **MCP** (um programa que dá ao Claude acesso a uma ferramenta; alguns se instalam com um comando, como o do Windows que ele já tem).
 - **Script ou API** (o Claude escreve um programa pequeno que usa a API da ferramenta com uma chave que a pessoa guarda no computador dela; serve quando não há conector).
 - **Na mão** (colar ou exportar um arquivo), enquanto isso.

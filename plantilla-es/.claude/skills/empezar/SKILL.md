@@ -37,7 +37,7 @@ Su vida, no solo su cargo: qué hace, a qué se dedica (puede tener más de un n
 Qué querría que su AIOS sepa siempre sin que se lo repita: datos de la empresa y de los clientes, decisiones y por qué las tomó, procesos ("cómo hacemos X"), precios y números, contactos, ideas, reuniones, documentos, aprendizajes, su forma de escribir. Preguntá por qué cosas se le olvidan, qué le preguntan siempre a él y qué busca seguido. **Todo lo que quiera entra**: no recortes "para empezar".
 
 ### 4. De dónde le llega la información, y cómo se conecta
-Para cada fuente (mail, calendario, WhatsApp, ClickUp, Drive, planillas, Hotmart, ActiveCampaign, Discord, grabaciones de reuniones, banco, la que sea): qué hay ahí, cuánto la usa y si querría que Claude la lea, la escriba o las dos. Y **explicale en una línea cómo se conectaría**:
+Para cada fuente (mail, calendario, WhatsApp, Instagram, Drive, planillas, su sistema de ventas o reservas, ClickUp, grabaciones de reuniones, banco, la que sea): qué hay ahí, cuánto la usa y si querría que Claude la lea, la escriba o las dos. Y **explicale en una línea cómo se conectaría**:
 - **Conector de claude.ai** (lo más simple: se activa en claude.ai → Configuración → Conectores y aparece solo acá). Hoy existen, por ejemplo, Gmail, Google Calendar, Google Drive y ClickUp. Fijate con `/mcp` cuáles ya tiene.
 - **MCP** (un programa que le da a Claude acceso a una herramienta; algunos se instalan con un comando, como el de Windows que ya tiene).
 - **Script o API** (Claude escribe un programa chico que usa la API de la herramienta con una clave que la persona guarda en su compu; sirve cuando no hay conector).

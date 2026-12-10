@@ -128,7 +128,7 @@ Si algo dio ❌, decí en una línea qué significa para ella (por ejemplo, "sin
 1. "Listo. Cerrá esta ventana y abrí **Mi cerebro** (o **Meu cérebro**) en el escritorio."
 2. "Ahí escribí **/empezar** (o **/comecar**): armamos juntos tu sistema."
 3. "Dos cosas a mano:
-   - En claude.ai → Configuración → Conectores, conectá Gmail, Google Calendar, Drive y ClickUp.
+   - En claude.ai → Configuración → Conectores, conectá los que uses (Gmail, Google Calendar, Drive, ClickUp…).
    - Para usar tu Chrome, instalá la extensión 'Claude' desde la Chrome Web Store y en Claude escribí `/chrome`."
 4. "Cuando haya herramientas nuevas, decime **'actualizá las herramientas'** (o **'atualiza as ferramentas'**): traigo lo nuevo sin tocar nada tuyo."
 

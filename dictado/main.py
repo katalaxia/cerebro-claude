@@ -45,13 +45,12 @@ LANGUAGE = _cfg.get("idioma", "es")
 # los terminos en ingles o de nicho se decodifican como la palabra mas parecida.
 # Tope de Whisper: ~224 tokens; lo que sobra se ignora en silencio.
 _BASE = {
-    "es": "Dictado en espanol sobre negocios, marketing digital y lanzamientos. ",
-    "pt": "Ditado em portugues do Brasil sobre negocios, marketing digital e lancamentos. ",
+    "es": "Dictado en espanol sobre trabajo y negocios. ",
+    "pt": "Ditado em portugues do Brasil sobre trabalho e negocios. ",
 }
-_TERMINOS = ("Terminos frecuentes: Claude, Claude Code, CLAUDE.md, GUES, Hotmart, "
-             "ActiveCampaign, ClickUp, Discord, WhatsApp, Google Drive, Gmail, "
-             "lanzamiento, webinar, captura, checkout, upsell, lead, funnel, "
-             "trafego, copy, VSL, Meta Ads, GTM, KPI, prompt, skill. ")
+# Lo propio de cada persona (su negocio, clientes, rubro) va en "palabras" de config.json.
+_TERMINOS = ("Terminos frecuentes: Claude, Claude Code, CLAUDE.md, WhatsApp, "
+             "Instagram, Google Drive, Gmail, prompt, skill. ")
 PROMPT = _BASE.get(LANGUAGE, _BASE["es"]) + _TERMINOS + _cfg.get("palabras", "")
 SAMPLE_RATE = 16000
 CHANNELS = 1

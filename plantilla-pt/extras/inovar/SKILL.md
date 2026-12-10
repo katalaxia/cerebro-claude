@@ -18,7 +18,7 @@ Vários pesquisadores (subagentes em paralelo) buscam na web como setores de for
 
 ## Quando usar e quando não
 
-- **Sim:** um problema real com ESTRUTURA (um processo, incentivos, como o dinheiro ou as pessoas se movem) em que o normal do setor não basta ou se busca um ângulo novo. Ex.: "os alunos compram o curso e não terminam", "o cliente nos chama só para o lançamento e depois some".
+- **Sim:** um problema real com ESTRUTURA (um processo, incentivos, como o dinheiro ou as pessoas se movem) em que o normal do setor não basta ou se busca um ângulo novo. Ex.: "os clientes compram uma vez e não voltam", "o cliente nos chama só para uma coisa pontual e depois some".
 - **Não:** para montar uma ideia do zero (conversa normal); para atacar algo já montado (`/roast`); para decisões de gosto ou nomes (não há mecanismo para trazer); para perguntas de dados (`/pesquisar`).
 
 ## O processo
@@ -27,8 +27,8 @@ Vários pesquisadores (subagentes em paralelo) buscam na web como setores de for
 
 > O cruzamento é tão bom quanto a abstração. Se você manda o problema cru, saem analogias de superfície ("hotelaria → programa de pontos"). E se você não escreve a abstração, cada pesquisador abstrai do seu jeito com o MESMO cérebro, e todos ficam parecidos.
 
-1. **Leve o problema para a forma estrutural.** Não "como consigo mais alunos", mas "como transformar compradores de uma vez só em recorrentes quando o produto é consumido uma vez só". Uma ou duas frases, sem o setor dentro. Se ajudar, leia o arquivo do projeto ou da área correspondente (segundo o mapa), o cliente (`empresa/clientes/<cliente>.md`) ou o projeto (`projetos/<nome>.md`).
-2. **Anote como o setor resolve isso hoje** (lançamentos digitais, infoprodutos): pelo que o usuário conta ou com 1 busca rápida. É a linha de base para depois dizer "isso já se usa aqui". Se a linha de base sozinha já resolve o problema e o usuário não está fazendo, diga isso no ponto de controle: talvez aqui não seja preciso inovar.
+1. **Leve o problema para a forma estrutural.** Não "como consigo mais clientes", mas "como transformar compradores de uma vez só em recorrentes quando o produto é consumido uma vez só". Uma ou duas frases, sem o setor dentro. Se ajudar, leia o arquivo do projeto ou da área correspondente (segundo o mapa), o cliente (`empresa/clientes/<cliente>.md`) ou o projeto (`projetos/<nome>.md`).
+2. **Anote como o setor dela resolve isso hoje** (o do negócio dela): pelo que o usuário conta ou com 1 busca rápida. É a linha de base para depois dizer "isso já se usa aqui". Se a linha de base sozinha já resolve o problema e o usuário não está fazendo, diga isso no ponto de controle: talvez aqui não seja preciso inovar.
 3. **Escolha 5 setores a partir da abstração** ("que outros setores têm esta mesma estrutura?"): 2 próximos, 2 a meia distância, 1 distante (a meia distância costuma dar o melhor; o distante é a aposta). Só setores com informação pública que dê para buscar.
 4. **PONTO DE CONTROLE — mostre ao usuário e espere o OK dele:** a abstração, a linha de base e os 5 setores. Ele pode vetar, trocar ou somar. 30 segundos aqui salvam a rodada inteira.
 
