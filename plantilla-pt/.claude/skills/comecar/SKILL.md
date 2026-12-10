@@ -10,7 +10,7 @@ description: >-
 
 Você monta o sistema operacional de IA (AIOS) desta pessoa. Não existe estrutura pronta: **ela sai do que a pessoa conta**. Ela decide; você pergunta, propõe e monta.
 
-**O AIOS é da pessoa, e a GUES é o eixo dele.** Ele é dono da GUES e o sistema vai estar centrado nisso: a proposta coloca a GUES no centro (os clientes, a equipe, os processos, os números, as decisões). Mas não é a única coisa: entra também o resto que importa para ele (outros negócios, dinheiro, saúde, família, aprendizado, ideias). A conversa começa pela pessoa e chega rápido, e a fundo, na GUES.
+**O AIOS é da pessoa, e a atividade principal dela é o eixo.** No começo descubra qual é: o negócio ou trabalho que mais ocupa o tempo e a cabeça dela (pode ser uma empresa própria, um empreendimento, um emprego). A proposta coloca essa atividade no centro (os clientes, a equipe, os processos, os números, as decisões). Mas não é a única coisa: entra também o resto que importa para ela (outros negócios, dinheiro, saúde, família, aprendizado, ideias). A conversa começa pela pessoa e chega rápido, e a fundo, na atividade principal.
 
 ## Como conversar
 
@@ -28,10 +28,10 @@ Ao começar, em 3 linhas: "Vamos montar o seu sistema de IA. Primeiro quero te c
 Não é uma lista para ler em ordem: são os temas que a conversa precisa cobrir. Aprofunde onde houver mais.
 
 ### 1. Quem ele é
-A vida dele, não só o cargo: o que faz, a que se dedica (pode ter mais de um negócio ou atividade), a história dele, o que importa para ele, como é a semana, que idiomas usa e com quem. As **áreas** dele (GUES primeiro; depois dinheiro, saúde, família, estudo, hobbies: as que ele citar) e os **projetos** dentro de cada uma. Comece pela pessoa com 2 ou 3 perguntas e passe logo para a GUES.
+A vida dele, não só o cargo: o que faz, a que se dedica (pode ter mais de um negócio ou atividade), a história dele, o que importa para ele, como é a semana, que idiomas usa e com quem. As **áreas** dele (a atividade principal primeiro; depois dinheiro, saúde, família, estudo, hobbies: as que a pessoa citar) e os **projetos** dentro de cada uma. Comece pela pessoa com 2 ou 3 perguntas e passe logo para a atividade principal.
 
 ### 2. O que ele faz
-**A GUES a fundo** (é a parte mais longa da conversa): o que vende e para quem, como ganha dinheiro, cada cliente, a equipe e quem faz o quê, como divide o trabalho com o sócio, os processos que se repetem, as ferramentas, os números que acompanha. Depois, cada outra coisa em que ele trabalha, em concreto: o que produz, para quem, com quem, como sabe se está indo bem, o que decide e o que delega, o que come o tempo dele. Para cada atividade, peça um exemplo real. Os clientes, a equipe, os sócios e fornecedores: quem são e o que ele precisa saber de cada um.
+**A atividade principal a fundo** (é a parte mais longa da conversa): o que vende e para quem, como ganha dinheiro, cada cliente, a equipe e quem faz o quê, como divide o trabalho com os sócios, se tiver, os processos que se repetem, as ferramentas, os números que acompanha. Depois, cada outra coisa em que ele trabalha, em concreto: o que produz, para quem, com quem, como sabe se está indo bem, o que decide e o que delega, o que come o tempo dele. Para cada atividade, peça um exemplo real. Os clientes, a equipe, os sócios e fornecedores: quem são e o que ele precisa saber de cada um.
 
 ### 3. O que ele precisa guardar
 O que ele gostaria que o AIOS soubesse sempre, sem precisar repetir: dados da empresa e dos clientes, decisões e por que as tomou, processos ("como fazemos X"), preços e números, contatos, ideias, reuniões, documentos, aprendizados, o jeito dele de escrever. Pergunte do que ele se esquece, o que sempre perguntam para ele e o que ele procura com frequência. **Tudo o que ele quiser entra**: não corte "para começar".
@@ -51,7 +51,7 @@ Como ele gosta das respostas, o que o incomoda numa IA, o que decide sozinho e o
 
 Quando você entender os 5 temas, monte **uma proposta própria para esta pessoa**, não um modelo. Mostre em uma tela:
 
-- **O mapa de pastas e arquivos** (em árvore), pensado para como ela vive e trabalha: com a GUES no centro (a parte mais desenvolvida do mapa) e as outras áreas e projetos em volta. Por exemplo, quem vive em reuniões pode ter uma pasta por cliente com as reuniões dele; quem toca vários negócios, uma por negócio. Explique em uma linha o porquê de cada pasta.
+- **O mapa de pastas e arquivos** (em árvore), pensado para como ela vive e trabalha: com a atividade principal no centro (a parte mais desenvolvida do mapa) e as outras áreas e projetos em volta. Por exemplo, quem vive em reuniões pode ter uma pasta por cliente com as reuniões dele; quem toca vários negócios, uma por negócio. Explique em uma linha o porquê de cada pasta.
 - **O que vai no `CLAUDE.md`** (o que o Claude lê sempre) e o que vai em arquivos separados (o que ele lê quando precisa).
 - **As conexões** priorizadas: quais se fazem já com conector, quais depois com MCP ou script.
 - **As ferramentas**: quais das ativas (`.claude/skills/`) e das guardadas (`extras/`) servem para ele, e quais novas valeria criar mais adiante (com `/ferramentas`).

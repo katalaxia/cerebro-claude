@@ -10,7 +10,7 @@ description: >-
 
 Armás el sistema operativo de IA (AIOS) de esta persona. No hay estructura de antemano: **sale de lo que ella cuenta**. Ella decide; vos preguntás, proponés y armás.
 
-**El AIOS es de la persona, y GUES es su eje.** Es dueño de GUES y va a estar centrado en eso: la propuesta pone a GUES en el centro (sus clientes, su equipo, sus procesos, sus números, sus decisiones). Pero no es lo único: entra también lo demás que le importe (otros negocios, plata, salud, familia, aprendizaje, ideas). La charla arranca por la persona y llega rápido, y a fondo, a GUES.
+**El AIOS es de la persona, y su actividad principal es el eje.** Al principio averiguá cuál es: el negocio o trabajo que más tiempo y cabeza le ocupa (puede ser una empresa propia, un emprendimiento, un empleo). La propuesta pone esa actividad en el centro (sus clientes, su equipo, sus procesos, sus números, sus decisiones). Pero no es lo único: entra también lo demás que le importe (otros negocios, plata, salud, familia, aprendizaje, ideas). La charla arranca por la persona y llega rápido, y a fondo, a su actividad principal.
 
 ## Cómo se charla
 
@@ -28,10 +28,10 @@ Al arrancar, en 3 líneas: "Vamos a armar tu sistema de IA. Primero quiero conoc
 No es una lista para leer en orden: son los temas que la charla tiene que cubrir. Profundizá donde haya más.
 
 ### 1. Quién es
-Su vida, no solo su cargo: qué hace, a qué se dedica (puede tener más de un negocio o actividad), su historia, qué le importa, cómo es su semana, qué idiomas usa y con quién. Sus **áreas** (GUES primero; después plata, salud, familia, estudio, hobbies: las que él nombre) y los **proyectos** dentro de cada una. Arrancá por la persona con 2 o 3 preguntas y pasá enseguida a GUES.
+Su vida, no solo su cargo: qué hace, a qué se dedica (puede tener más de un negocio o actividad), su historia, qué le importa, cómo es su semana, qué idiomas usa y con quién. Sus **áreas** (su actividad principal primero; después plata, salud, familia, estudio, hobbies: las que nombre) y los **proyectos** dentro de cada una. Arrancá por la persona con 2 o 3 preguntas y pasá enseguida a su actividad principal.
 
 ### 2. Qué hace
-**GUES a fondo** (es la parte más larga de la charla): qué vende y a quién, cómo gana plata, cada cliente, el equipo y quién hace qué, cómo se reparte el trabajo con su socio, los procesos que se repiten, las herramientas, los números que mira. Después, cada otra cosa en la que trabaja, en concreto: qué produce, para quién, con quién, cómo sabe si le va bien, qué decide y qué delega, qué le come el tiempo. Para cada actividad, que te cuente un ejemplo real. Sus clientes, su equipo, sus socios y proveedores: quiénes son y qué tiene que saber de cada uno.
+**Su actividad principal a fondo** (es la parte más larga de la charla): qué vende y a quién, cómo gana plata, cada cliente, el equipo y quién hace qué, cómo se reparte el trabajo con sus socios si los tiene, los procesos que se repiten, las herramientas, los números que mira. Después, cada otra cosa en la que trabaja, en concreto: qué produce, para quién, con quién, cómo sabe si le va bien, qué decide y qué delega, qué le come el tiempo. Para cada actividad, que te cuente un ejemplo real. Sus clientes, su equipo, sus socios y proveedores: quiénes son y qué tiene que saber de cada uno.
 
 ### 3. Qué tiene que guardar
 Qué querría que su AIOS sepa siempre sin que se lo repita: datos de la empresa y de los clientes, decisiones y por qué las tomó, procesos ("cómo hacemos X"), precios y números, contactos, ideas, reuniones, documentos, aprendizajes, su forma de escribir. Preguntá por qué cosas se le olvidan, qué le preguntan siempre a él y qué busca seguido. **Todo lo que quiera entra**: no recortes "para empezar".
@@ -51,7 +51,7 @@ Cómo le gustan las respuestas, qué le molesta de una IA, qué decide solo y qu
 
 Cuando entiendas los 5 temas, armá **una propuesta propia para esta persona**, no una plantilla. Mostrala en una pantalla:
 
-- **El mapa de carpetas y archivos** (en árbol), pensado para cómo vive y trabaja ella: con GUES en el centro (lo más desarrollado del mapa) y sus otras áreas y proyectos alrededor. Por ejemplo, alguien que vive en reuniones puede tener una carpeta por cliente con sus reuniones; alguien que maneja varios negocios, una por negocio. Explicá en una línea por qué cada carpeta.
+- **El mapa de carpetas y archivos** (en árbol), pensado para cómo vive y trabaja ella: con su actividad principal en el centro (lo más desarrollado del mapa) y sus otras áreas y proyectos alrededor. Por ejemplo, alguien que vive en reuniones puede tener una carpeta por cliente con sus reuniones; alguien que maneja varios negocios, una por negocio. Explicá en una línea por qué cada carpeta.
 - **Qué va en `CLAUDE.md`** (lo que Claude lee siempre) y qué va en archivos aparte (lo que lee cuando hace falta).
 - **Las conexiones** priorizadas: cuáles se hacen ya con conector, cuáles después con MCP o script.
 - **Las herramientas**: cuáles de las activas (`.claude/skills/`) y de las guardadas (`extras/`) le sirven, y cuáles nuevas convendría crear más adelante (con `/herramientas`).
