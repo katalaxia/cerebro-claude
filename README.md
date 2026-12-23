@@ -12,8 +12,8 @@ Un sistema operativo de IA personal (un "segundo cerebro") en Claude Code, para 
    irm https://claude.ai/install.ps1 | iex
    ```
    Cerrá PowerShell, abrilo de nuevo y escribí `claude`. La primera vez te pide entrar con tu cuenta de Claude.
-2. Decile a Claude: **"instalá mi cerebro desde https://github.com/MDU142008/cerebro-claude"**
-   (em português: **"instala meu cérebro a partir de https://github.com/MDU142008/cerebro-claude"**)
+2. Decile a Claude: **"instalá mi cerebro desde https://github.com/katalaxia/cerebro-claude"**
+   (em português: **"instala meu cérebro a partir de https://github.com/katalaxia/cerebro-claude"**)
 3. Seguí lo que te dice. **Regla 1:** Claude te pide permiso para cada paso. Leé y aprobá solo lo que entendés.
 4. Cuando termine, abrí **Mi cerebro** en el escritorio y escribí `/empezar` (o `/comecar`).
 
